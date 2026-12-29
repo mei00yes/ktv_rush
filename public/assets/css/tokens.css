@@ -1,0 +1,56 @@
+:root {
+  color-scheme: dark;
+  --plum: #1b1128;
+  --plum-deep: #130b1e;
+  --ink: #110a19;
+  --ink-panel: #160d21;
+  --ink-raised: #1c122a;
+  --navy-800: #171225;
+  --violet: #8b5cf6;
+  --violet-bright: #a78bfa;
+  --violet-soft: #c4b5fd;
+  --cyan: #2dd4bf;
+  --cyan-ink: #0d9488;
+  --coral: #fb7185;
+  --coral-strong: #f43f5e;
+  --offwhite: #f4f1ec;
+  --muted-dark: #b5a8c9;
+  --line-light: rgba(244, 241, 236, 0.14);
+  --line-dark: rgba(244, 241, 236, 0.13);
+  --green-bg: #dcfce7;
+  --green-fg: #166534;
+  --amber-bg: #fef3c7;
+  --amber-fg: #92400e;
+  --red-bg: #fee2e2;
+  --red-fg: #991b1b;
+  --surface-page: var(--plum-deep);
+  --surface-panel: var(--ink-panel);
+  --surface-raised: var(--ink-raised);
+  --text-primary: var(--offwhite);
+  --text-muted: var(--muted-dark);
+  --border-color: var(--line-dark);
+  --input-bg: var(--ink-raised);
+  --input-border: #514563;
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+  --shadow-panel: 0 18px 50px rgba(0, 0, 0, 0.28);
+  --shadow-coral: 0 0 0 1px rgba(251, 113, 133, 0.6), 0 0 28px rgba(251, 113, 133, 0.38);
+  --transition-fast: 140ms ease;
+  --transition-base: 200ms ease;
+  --layout-max: 1180px;
+}
+
+.theme-light {
+  color-scheme: light;
+  --surface-page: #f4f1ec;
+  --surface-panel: #ffffff;
+  --surface-raised: #f7f5fa;
+  --text-primary: #241933;
+  --text-muted: #6f6580;
+  --border-color: #ddd7e3;
+  --input-bg: #ffffff;
+  --input-border: #ccc4d8;
+}
